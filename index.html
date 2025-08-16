@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Your Name - Personal Homepage</title>
+    <title>Chao - Personal Homepage</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header>
         <nav>
             <div class="logo">
-                <h1>Your Name</h1>
+                <h1>Chao's Page</h1>
             </div>
             <ul class="nav-links">
                 <li><a href="#about">About</a></li>
@@ -22,9 +22,10 @@
 
     <main>
         <section id="hero">
+            <div class="breathing-circle"></div>
             <div class="hero-content">
-                <h1>Hello, I'm Your Name</h1>
-                <p>Software Developer & Creative Problem Solver</p>
+                <h1>Ciao, I'm Chao</h1>
+                <p>AI/ML/Data Leader & Creative Problem Solver</p>
                 <a href="#contact" class="cta-button">Get In Touch</a>
             </div>
         </section>
@@ -32,7 +33,150 @@
         <section id="about">
             <div class="container">
                 <h2>About Me</h2>
-                <p>I'm a passionate developer with experience in web technologies and a love for creating meaningful digital experiences.</p>
+                <div class="about-interactive">
+                    <div class="about-tabs">
+                        <button class="tab-btn active" data-tab="experience">
+                            <span class="tab-text">Work Experience</span>
+                        </button>
+                        <button class="tab-btn" data-tab="background">
+                            <span class="tab-text">Background</span>
+                        </button>
+                        <button class="tab-btn" data-tab="traits">
+                            <span class="tab-text">Professional Traits</span>
+                        </button>
+                        <button class="tab-btn" data-tab="myname">
+                            <span class="tab-text">Chao or Zhichao</span>
+                        </button>
+                    </div>
+                    
+                    <div class="tab-content">
+                        <div class="tab-panel" id="myname">
+                            <div class="myname-guide">
+                                <h3>You can just call me Chao, like Ciao in Italian.
+                                    But if you are curious about my full name, here it is:
+                                </h3>
+                                <div class="name-breakdown">
+                                    <div class="name-part">
+                                        <span class="chinese">智超</span>
+                                        <span class="phonetic">Zhì Chāo</span>
+                                        <span class="english">Zhichao</span>
+                                    </div>
+                                    <button class="play-pronunciation" onclick="playPronunciation()">
+                                        <span class="play-text">Play Pronunciation</span>
+                                    </button>
+                                </div>
+                                <div class="myname-tips"><p><strong>Meaning:</strong> 智 (intelligence) + 超 (exceed/surpass)</p></div>
+                            </div>
+                        </div>
+                        
+                        <div class="tab-panel" id="background">
+                            <div class="background-info">
+                                <h3>Background</h3>
+                                <div class="background-grid">
+                                    <div class="bg-item">
+                                        <div class="bg-icon">🎓</div>
+                                        <h4>Education</h4>
+                                        <p>PhD degree in Applied Mathematics, obtained from CWI, where Python was invented</p>
+                                    </div>
+                                    <div class="bg-item">
+                                        <div class="bg-icon">🌏</div>
+                                        <h4>Origin</h4>
+                                        <p>Born in China, living in Europe since 2012, embracing global perspectives and cross-cultural collaboration</p>
+                                    </div>
+                                    <div class="bg-item">
+                                        <div class="bg-icon">🚀</div>
+                                        <h4>Journey</h4>
+                                        <p>From academic to business, from development to AI leadership, always pushing boundaries</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="tab-panel" id="traits">
+                            <div class="traits-showcase">
+                                <h3>Professional Traits</h3>
+                                <div class="traits-grid">
+                                    <div class="trait-card" data-trait="innovation">
+                                        <div class="trait-icon">🧠</div>
+                                        <h4>Innovation Leader</h4>
+                                        <p>Driving cutting-edge AI solutions and breakthrough thinking</p>
+
+                                    </div>
+                                    <div class="trait-card" data-trait="collaboration">
+                                        <div class="trait-icon">🤝</div>
+                                        <h4>Team Collaborator</h4>
+                                        <p>Building bridges between technical and business teams</p>
+                                    </div>
+                                    <div class="trait-card" data-trait="problem-solving">
+                                        <div class="trait-icon">🔧</div>
+                                        <h4>Problem Solver</h4>
+                                        <p>Tackling complex challenges with creative solutions</p>
+                                    </div>
+                                    <div class="trait-card" data-trait="mentorship">
+                                        <div class="trait-icon">👥</div>
+                                        <h4>Mentor & Guide</h4>
+                                        <p>Developing talent and fostering growth in others</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="tab-panel active" id="experience">
+                            <div class="experience-timeline">
+                                <h3>Work Experience</h3>
+                                <div class="timeline">
+                                    <div class="timeline-item">
+                                        <div class="timeline-date">2024 - Present</div>
+                                        <div class="timeline-content">
+                                                <div class="company-logo tesla-logo">
+                                                    <img src="assets/Tesla_logo.png" alt="Tesla Logo" width="100" height="100">
+                                                </div>
+                                                    <h4>Data Science Manager</h4>
+
+                                                <p>Leading data science for Tesla's EMEA Sales, Service, and Delivery to drive operational excellence and strategic growth with AI and Machine Learning for enterprise solutions.</p>
+                                            <div class="skills-tags">
+                                                <span class="skill-tag">Leadership</span>
+                                                <span class="skill-tag">Interprise</span>
+                                                <span class="skill-tag">AI/ML</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="timeline-item">
+                                        <div class="timeline-date">2020 - 2023</div>
+                                        <div class="timeline-content">
+                                            <div class="company-logo metyis-logo">
+                                                <img src="assets/metyis-logo.png" alt="Metyis Logo" width="180" height="60">
+                                            </div>               
+                                                                                        <h4>Ecom. Data Science Manager</h4>
+                             
+                                            <p>Leading top talents to leverage data science & analytics to grow ecommerce businesses in the fashion retail industry.</p>
+                                            <div class="skills-tags">
+                                                <span class="skill-tag">Data Science/Analytics</span>
+                                                <span class="skill-tag">Growth</span>
+                                                <span class="skill-tag">Digital</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="timeline-item">
+                                        <div class="timeline-date">2018 - 2020</div>
+                                        <div class="timeline-content">
+                                            <div class="company-logo wehkamp-logo">
+                                                <img src="assets/wehkamp-logo.png" alt="Wehkamp Logo" width="160" height="60">
+                                            </div>           
+                                            <h4>Senior Data Scientist</h4>
+                                            <p>Developing cool AI and ML products for ecommerce business e.g. recommendation system, visual recognition, NLP.</p>
+                                            <div class="skills-tags">
+                                                <span class="skill-tag">Recommendation System</span>
+                                                <span class="skill-tag">AI</span>
+                                                <span class="skill-tag">Machine Learning / Deep Learning</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -41,14 +185,21 @@
                 <h2>Projects</h2>
                 <div class="project-grid">
                     <div class="project-card">
-                        <h3>Project 1</h3>
-                        <p>Description of your first project.</p>
-                        <a href="#" class="project-link">View Project</a>
+                        <h3>GlossGen</h3>
+                        <p>AI-powered data documentation tool that generates glossaries for database tables and columns in just one click. Helps organizations understand their data structure with automatic relationship extraction and Markdown export.</p>
+                        <div class="project-video">
+                            <iframe width="100%" height="250" src="https://www.youtube.com/embed/f3ihigFWMlI" title="GlossGen Demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://glossgen.github.io/" class="project-link">View Project</a>
+                        </div>
                     </div>
                     <div class="project-card">
-                        <h3>Project 2</h3>
-                        <p>Description of your second project.</p>
-                        <a href="#" class="project-link">View Project</a>
+                        <h3>EV Charging Site Intelligence</h3>
+                        <p>AI-powered platform helping EV charging operators make data-driven decisions for optimal site placement across Europe. Combines real government data (population density, land costs, regulatory scores) with live infrastructure analysis.</p>
+                        <div class="project-video">
+                            <iframe width="100%" height="250" src="https://www.youtube.com/embed/VMZuHvzp6-U" title="EV Charging Site Intelligence Demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -59,16 +210,16 @@
                 <h2>Contact</h2>
                 <p>Let's connect and discuss opportunities.</p>
                 <div class="contact-links">
-                    <a href="mailto:your.email@example.com">Email</a>
-                    <a href="https://linkedin.com/in/yourprofile">LinkedIn</a>
-                    <a href="https://github.com/yourusername">GitHub</a>
+                    <a href="mailto:zhchzhong@gmail.com">Email: zhchzhong@gmail.com</a>
+                    <a href="https://www.linkedin.com/in/zhichaozhong/">LinkedIn</a>
+                    <a href="https://github.com/theotherzc">GitHub</a>
                 </div>
             </div>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2024 Your Name. All rights reserved.</p>
+        <p>&copy; 2025 Zhichao. All rights reserved.</p>
     </footer>
 
     <script src="script.js"></script>
